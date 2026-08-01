@@ -318,6 +318,10 @@ const archiveItems = [
         hidden: true,
         
         content: `
+    Note: 
+    (if someone is seeing this... I dont think anyone will see but if you
+    do see this please dont forget me)
+    
     This shouldn't have been restored.
     Why do the files keep restoring?!
     
